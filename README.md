@@ -1,11 +1,11 @@
 <p align="center">
-  <img src=".github/assets/banner.jpg" alt="MicroShop, a shop split into Flask microservices" width="100%">
+  <picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/banner-dark.webp"><img src=".github/assets/banner-light.webp" alt="MicroShop, a shop split into Flask microservices" width="100%"></picture>
 </p>
 
 Coursework for the microservices module of the ESME engineering course (2025). **MicroShop** is a small online shop
 whose back end is split into independent Flask services behind an API gateway, with token-based authentication.
 
-![Login, products, user management and payment pages](.github/assets/screens.jpg)
+<picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/screens-dark.webp"><img src=".github/assets/screens-light.webp" alt="Login, products, user management and payment pages"></picture>
 
 ## Architecture
 
